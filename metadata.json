@@ -1,0 +1,7 @@
+{
+  "name": "PhotoSpark Image Enhancer",
+  "description": "An AI-powered mobile application to enhance, restore, and magically edit your photos using Google's Gemini API.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
